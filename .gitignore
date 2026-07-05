@@ -1,0 +1,5 @@
+data/train.csv
+data/test.csv
+data/*.tgz
+__pycache__/
+*.pyc
